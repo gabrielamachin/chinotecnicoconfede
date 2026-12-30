@@ -9,8 +9,8 @@ export const sampleTerms: Term[] = [
 ];
 
 export const topics = [
-  { name: "Mantenimiento", pinyin: "wéixiū" },
-  { name: "Producción y calidad", pinyin: "shēngchǎn yǔ zhìliàng" },
-  { name: "Línea y taller", pinyin: "liúshuǐxiàn yǔ chējiān" },
-  { name: "Inventario y logística", pinyin: "kùcún yǔ wùliú" },
+  { name: "Mantenimiento", hanzi: "维修", pinyin: "wéixiū" },
+  { name: "Producción y calidad", hanzi: "生产与质量", pinyin: "shēngchǎn yǔ zhìliàng" },
+  { name: "Línea y taller", hanzi: "流水线与车间", pinyin: "liúshuǐxiàn yǔ chējiān" },
+  { name: "Inventario y logística", hanzi: "库存与物流", pinyin: "kùcún yǔ wùliú" },
 ];

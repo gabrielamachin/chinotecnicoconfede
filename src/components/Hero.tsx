@@ -1,4 +1,5 @@
 import { heroTerm } from "../data/vocab";
+import { resources } from "../data/resources";
 import Button from "./Button";
 import VocabCard from "./VocabCard";
 
@@ -17,6 +18,7 @@ export default function Hero() {
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
           <Button href="#muestra">Practicar frases clave</Button>
+          {resources.length > 0 && <Button href="#recursos" variant="ghost">Descargar glosario</Button>}
         </div>
         <p className="mt-3 text-sm text-mist">Empieza con tres expresiones clave para consultar y practicar.</p>
       </div>

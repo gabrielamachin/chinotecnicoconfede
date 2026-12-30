@@ -20,7 +20,7 @@
 }
 
 @utility wrap { width: min(1100px, 100% - 2.5rem); margin-inline: auto; }
-@utility page-section { padding-block: clamp(3.5rem, 9vw, 6.5rem); }
+@utility page-section { padding-block: clamp(2.75rem, 5vw, 4.5rem); }
 /* Tarjeta de la marca: fondo #1E293B con barra roja a la izquierda */
 @utility card {
   border-radius: 20px;

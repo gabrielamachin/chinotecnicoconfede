@@ -12,11 +12,14 @@ export default function About() {
       <p className="mt-4 max-w-[60ch]">
         Cada término incluye hanzi, pinyin y traducción para que puedas consultarlo y practicarlo en contexto.
       </p>
-      <dl className="mt-10 grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-4">
+      <dl className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {topics.map((t) => (
-          <div key={t.name}>
+          <div className="card" key={t.name}>
             <dt className="font-semibold">{t.name}</dt>
-            <dd className="text-mist">{t.pinyin}</dd>
+            <dd className="mt-2">
+              <span className="block font-han text-lg text-cream" lang="zh-Hans">{t.hanzi}</span>
+              <span className="mt-1 block text-gold">{t.pinyin}</span>
+            </dd>
           </div>
         ))}
       </dl>
