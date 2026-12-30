@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Kit de marca @chinotecnicoconfede */
+@theme {
+  --color-ink: #0f172a;
+  --color-panel: #1e293b;
+  --color-vermilion: #e63946;
+  --color-gold: #f4b942;
+  --color-cream: #f8f4ec;
+  --color-mist: #94a3b8;
+  --font-sans: "Poppins", "Montserrat", system-ui, sans-serif;
+  --font-han: "Noto Sans SC", "Noto Sans JP", sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { background: var(--color-ink); color: var(--color-cream); font-size: 1.0625rem; line-height: 1.6; }
+  :focus-visible { outline: 3px solid var(--color-gold); outline-offset: 3px; }
+}
+
+@utility wrap { width: min(1100px, 100% - 2.5rem); margin-inline: auto; }
+@utility page-section { padding-block: clamp(3.5rem, 9vw, 6.5rem); }
+/* Tarjeta de la marca: fondo #1E293B con barra roja a la izquierda */
+@utility card {
+  border-radius: 20px;
+  border-left: 10px solid var(--color-vermilion);
+  background: var(--color-panel);
+  padding: 1.5rem 1.75rem;
+}
