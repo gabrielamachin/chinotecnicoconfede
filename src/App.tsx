@@ -1,7 +1,21 @@
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Sample from "./components/Sample";
+import Resources from "./components/Resources";
+import Socials from "./components/Socials";
+import Footer from "./components/Footer";
+
 export default function App() {
   return (
-    <main className="wrap page-section">
-      <h1 className="text-4xl font-bold">Chino Técnico con Fede</h1>
-    </main>
+    <>
+      <main>
+        <Hero />
+        <About />
+        <Sample />
+        <Resources />
+        <Socials />
+      </main>
+      <Footer />
+    </>
   );
 }
